@@ -20,3 +20,18 @@ sudo make install
 cp sxhkd/examples/background_shell sxhkdrc ~/.config/sxhkd/
 cp bspwm/examples/bspwmrc ~/.config/bspwm/
 ```
+
+## config for sxhkd looks like this
+```
+# Reload functions
+super + Escape
+	"$XDG_CONFIG_HOME"/sxhkd/functions
+
+super + Enter
+    termite
+
+super + f
+    firefox-developer-edition
+```
+
+This did not work.
