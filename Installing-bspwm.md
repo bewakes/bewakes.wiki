@@ -27,11 +27,16 @@ cp bspwm/examples/bspwmrc ~/.config/bspwm/
 super + Escape
 	"$XDG_CONFIG_HOME"/sxhkd/functions
 
-super + Enter
+super + Return
     termite
 
 super + f
     firefox-developer-edition
 ```
-
-This did not work.
+And in `.xinitrc`:
+```
+...
+sxhkd &
+exec bspwm
+```
+This worked. sxhkd was launched. But initially it did not because I hade wrong name for Return key in sxhkdrc. I did 'Enter' instead of 'Return'.
